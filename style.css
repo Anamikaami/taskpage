@@ -1,0 +1,10 @@
+div{
+    width: 400px;
+    height: 400px;
+    background-color: violet;
+}
+#head1{
+
+    border:2px solid black;
+    margin: 30px;
+}
